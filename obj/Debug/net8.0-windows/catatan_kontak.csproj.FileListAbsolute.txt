@@ -1,0 +1,16 @@
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\bin\Debug\net8.0-windows\catatan_kontak.exe
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\bin\Debug\net8.0-windows\catatan_kontak.deps.json
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\bin\Debug\net8.0-windows\catatan_kontak.runtimeconfig.json
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\bin\Debug\net8.0-windows\catatan_kontak.dll
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\bin\Debug\net8.0-windows\catatan_kontak.pdb
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.Form1.resources
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.csproj.GenerateResource.cache
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.AssemblyInfoInputs.cache
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.AssemblyInfo.cs
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.csproj.CoreCompileInputs.cache
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.dll
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\refint\catatan_kontak.dll
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.pdb
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\catatan_kontak.genruntimeconfig.cache
+C:\Users\Ibnu\source\repos\catatan_kontak\catatan_kontak\obj\Debug\net8.0-windows\ref\catatan_kontak.dll
